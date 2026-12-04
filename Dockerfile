@@ -30,8 +30,8 @@ RUN rm -rf /var/cache/apk/* /root/.cache
 # this is required to fix GitLab CI/CD - which is waitng for all exposed ports
 FROM scratch
 
-LABEL maintainer.1="André Hähnel <andre.haehnel@netresearch.de>" \
-      maintainer.2="Sebastian Mendel <sebastian.mendel@netresearch.de>"
+LABEL maintainer.1="André Hähnel <andre.haehnel@lufox.de>" \
+      maintainer.2="Sebastian Mendel <sebastian.mendel@lufox.de>"
 
 COPY --from=upstream / /
 
