@@ -56,7 +56,7 @@ jobs:
           image_resource:
             type: docker-image
             source:
-              repository: ghcr.io/netresearch/dcind
+              repository: ghcr.io/lufox-digital/dcind
           inputs:
             - name: code
             - name: redis
